@@ -1,1 +1,1 @@
-Welcome to the gongmo wiki!
+[[데이터 출처]]
